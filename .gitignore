@@ -1,0 +1,62 @@
+# ------------------
+# Python
+# ------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ------------------
+# Build / packaging
+# ------------------
+build/
+dist/
+*.egg-info/
+
+# ------------------
+# Logs / temp files
+# ------------------
+*.log
+*.tmp
+*.swp
+
+# ------------------
+# PyCharm / JetBrains
+# ------------------
+.idea/
+*.iml
+
+# ------------------
+# Cache
+# ------------------
+cache/
+*.cache
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# ------------------
+# OS files
+# ------------------
+.DS_Store
+Thumbs.db
+
+# ------------------
+# ML / Training outputs
+# ------------------
+runs/
+checkpoints/
+outputs/
+results/
+figures/
+tensorboard/
