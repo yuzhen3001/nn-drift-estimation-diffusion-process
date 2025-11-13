@@ -58,5 +58,4 @@ runs/
 checkpoints/
 outputs/
 results/
-figures/
 tensorboard/
