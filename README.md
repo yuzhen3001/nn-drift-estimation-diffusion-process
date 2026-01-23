@@ -2,7 +2,7 @@
 
 This repository contains the code accompanying the paper:
 
-**“Drift Estimation for Diffusion Processes Using Neural Networks Based on Discretely Observed Independent Paths”** by **Yuzhen Zhao, Yating Liu, and Marc Hoffmann**, accepted by **AAAI 2026**.
+**“Drift Estimation for Diffusion Processes Using Neural Networks Based on Discretely Observed Independent Paths”** by **Yuzhen Zhao, Yating Liu, and Marc Hoffmann**, accepted by **AAAI 2026 (oral)**.
 
 The code reproduces all experiments in the paper, including data generation, neural-network–based drift estimation, B-spline baseline comparisons, and figure generation.
 
